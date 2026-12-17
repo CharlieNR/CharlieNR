@@ -1,21 +1,66 @@
-<h1 align="center">Hi 👋, I'm Charlie</h1>
-<h3 align="center">Hobby Coder</h3>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=charlienr" alt="charlienr" /></a> </p>
-
-- 🔭 I’m currently working on [PiTV](https://github.com/CharlieNR/PiTV/)
-
-- 🌱 I’m currently learning **Python & Swift**
-
-- 👨‍💻 All of my projects are available at [github.com/CharlieNR](github.com/CharlieNR)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=charlienr&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F246850044%3Fu%3De744b9571d99a45643b032508cd951750c787096%26v%3D4" alt="charlienr hero visual" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> </p>
+<p align="center"><b>Charlie</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=charlienr&show_icons=true&locale=en" alt="charlienr" /></p>
+<p align="center"><a href="https://github.com/charlienr">GitHub</a></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=charlienr&" alt="charlienr" /></p>
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=charlienr&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F246850044%3Fu%3De744b9571d99a45643b032508cd951750c787096%26v%3D4" alt="charlienr projects visual" />
+</p>
+
+- [MarkItDown-App-Updates](https://github.com/CharlieNR/MarkItDown-App-Updates) · ★ 1 — Auto updating system for an application version of the Markitdown system made by microsoft for MacBo
+- [PiTV](https://github.com/CharlieNR/PiTV) · ★ 0 — PiTV — A custom Raspberry Pi media center interface running firmware v2026.2.1.0
+- [homebridge-config-ui-x](https://github.com/CharlieNR/homebridge-config-ui-x) · ★ 0 — The Homebridge UI. Monitor, configure and backup Homebridge from a browser. - TEST
+- [NewInput](https://github.com/CharlieNR/NewInput) · ★ 0 — Allow the user to auto capitalise the first letter in a python input
+- [pastglobe](https://github.com/CharlieNR/pastglobe) · ★ 0
+- [CharlieNR](https://github.com/CharlieNR/CharlieNR) · ★ 0
+
+</details>
+
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=charlienr&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F246850044%3Fu%3De744b9571d99a45643b032508cd951750c787096%26v%3D4" alt="charlienr stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>10</b> public repositories, <b>1</b> stars, <b>975</b> contributions in the last year, a longest streak of <b>9</b> days and <b>0</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=charlienr&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F246850044%3Fu%3De744b9571d99a45643b032508cd951750c787096%26v%3D4" alt="charlienr stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=charlienr&theme=neon" alt="charlienr contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=charlienr&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F246850044%3Fu%3De744b9571d99a45643b032508cd951750c787096%26v%3D4" alt="charlienr social visual" />
+</p>
+
+</details>
